@@ -1,0 +1,6 @@
+{
+  "name": "Little Panda Explorer",
+  "description": "เกมผจญภัยภาษาจีนสำหรับเด็กประถม เรียนรู้คำศัพท์และประโยคระดับ YCT 1-2 พร้อมพินอินและเสียงอ่านกับแพนด้าน้อยนักสำรวจ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
